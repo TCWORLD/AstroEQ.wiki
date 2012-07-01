@@ -13,7 +13,7 @@ Once you have downloaded the [Arduino IDE](http://arduino.cc/en/Main/Software), 
 
  The AstroEQ5.zip download from the Downloads page contains two parts. Firstly there is the AstroEQ5 project, and secondly there is a folder called "Open Me First". To start with you need to extract the ZIP file. When you extract it, it is important that you put the extracted files in the following location: <My Documents>\Arduino\AstroEQ5\. Once it is extracted, navigate to "<My Documents>\Arduino\AstroEQ5\Open Me First".
 
-![Open Me First folder](https://github.com/TCWORLD/AstroEQ/tree/master/WikiFiles/openMeFirst.jpg)
+![Open Me First folder](https://github.com/TCWORLD/AstroEQ/raw/master/WikiFiles/openMeFirst.jpg)
 
  In order for Arduino to work with AstroEQ there are a couple of fixes that need to be applied. This can be done very simply by copying the folder named "hardware" from "Open me First" to <Arduino Dir>. When you paste it, Windows will ask if you want to merge the folder with the existing one, select Yes to all folders. Also it may ask you if you want to replace some files, again just select Yes to all. Doing this will apply some patches I have made.
 
@@ -21,7 +21,7 @@ Once you have downloaded the [Arduino IDE](http://arduino.cc/en/Main/Software), 
 
  The IDE is now setup, so it is time to run it. Double click on "arduino.exe" or the shortcut to it if you made one in Step1. The IDE should appear. Once it loads, select File->Sketchbook->AstroEQ5. See the image below (the list of files shown will look different, but AstroEQ5 should be visible):
 
-![Opening the project](https://github.com/TCWORLD/AstroEQ/tree/master/WikiFiles/sketchbook.jpg)
+![Opening the project](https://github.com/TCWORLD/AstroEQ/raw/master/WikiFiles/sketchbook.jpg)
 
  Once open, you should see lots of code, along with 5 files in tabs near the top (AstroEQ5, commands.cpp, commands.h, synta.cpp, synta.h). If you see all the files, then everything has gone well. If you cant see them, or AstroEQ5 is not visible in the list of Sketchbooks, make sure you have extracted the files to the correct location in step 2).
 
@@ -32,7 +32,7 @@ Once you have downloaded the [Arduino IDE](http://arduino.cc/en/Main/Software), 
 
  Inside the "open me first" folder, there is an Excel file called "Initialisation Variable Calculator.xlsx". This will allow you to enter specifics about your mount an it will generate a line of code needed to customise AstroEQ5 to your mount. (If you dont have Excel 2007 or newer, you can use OpenOffice 3.0 or higher). Open up the calculator, you should see something like this:
 
-![The Calculator](https://github.com/TCWORLD/AstroEQ/tree/master/WikiFiles/calculator.jpg)
+![The Calculator](https://github.com/TCWORLD/AstroEQ/raw/master/WikiFiles/calculator.jpg)
 
  There is a dark green cell which has the code written in it [Synta synta(1281, ...);]. This is the initialisation code which is automatically customised based on the other cells. In order to set it up, you need to know the following:
 * Total mount Gear ratio
@@ -50,7 +50,7 @@ Once the numbers are entered, copy the cell containing the new initialisation co
 
 If you scroll down through this comment, you will reach a line which is very similar to the one given to you in excel (There is a comment above it which says that it is the initialisation code). Replace this line with the copied cell from Excel.
 
-![Setting the Initialisation Code](https://github.com/TCWORLD/AstroEQ/tree/master/WikiFiles/initCode.jpg)
+![Setting the Initialisation Code](https://github.com/TCWORLD/AstroEQ/raw/master/WikiFiles/initCode.jpg)
 
 About four lines below this line, there is another comment which describes a beta function to do with increasing motor torque. If you want to try this feature, remove the two "//" from the line "//#define USEHIGHSPEEDMODE 1" below. This will enable the feature. I am not sure how well it works yet, so if you are unsure, leave it turned off.
 
@@ -59,7 +59,7 @@ About four lines below this line, there is another comment which describes a bet
 
 Uploading the code is pretty simple. Once you have made the customisations above, save the project (File->Save), then select Tools->Board->"AstroEQ /w Atmega162".
 
-![Selecting the correct board](https://github.com/TCWORLD/AstroEQ/tree/master/WikiFiles/selectBoard.jpg)
+![Selecting the correct board](https://github.com/TCWORLD/AstroEQ/raw/master/WikiFiles/selectBoard.jpg)
 
 Then, plug in your AstroEQ board. Windows should then install the driver for it. If Windows says that it failed to install the driver, then it means it failed to find it through Windows Update. This does sometimes happen, but is not the end of the world. If it does happen, the you need to install it manually. Information on how to do this can be found [here](http://msdn.microsoft.com/en-us/library/windows/hardware/ff553639(v=vs.85).aspx). The driver is located at "<My Documents>\AstroEQ5\Open me first\Driver (Atmega162 Version)", and is called "mchpcdc.inf".
 
