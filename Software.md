@@ -1,4 +1,4 @@
-* [Back Home](https://github.com/TCWORLD/AstroEQ/wiki/Home)
+* [Back Home](Home)
 
 ## Setup the IDE
 Once you have downloaded the [Arduino IDE](http://arduino.cc/en/Main/Software), there are a couple of steps required to set it up to allow AstroEQ to work. Please note that I am assuming you are using Windows, as currently EQMOD doesn't support Mac or Linux, except through a virtual machine such as Wine (Linux) or Bootcamp (Mac). If using a virtual copy of Windows, the following instructions *should* work, though I haven't tested them. 
