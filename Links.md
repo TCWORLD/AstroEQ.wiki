@@ -1,5 +1,5 @@
-### [Back](https://github.com/TCWORLD/AstroEQ/wiki/Home)
+* [Back](https://github.com/TCWORLD/AstroEQ/wiki/Home)
 
-***
+## Useful Links
 
 Will contain useful links
