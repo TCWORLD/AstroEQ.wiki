@@ -1,9 +1,9 @@
 ### Contents
-  * **[Software](Software)** - A description of how to customise and upload AstroEQ5
-  * **[Hardware](Hardware)** - Parts Lists, Design specifics, etc. of the Hardware
-  * **[Downloads](https://github.com/TCWORLD/AstroEQ/downloads)** - The AstroEQ Github download page
-  * **[Version History](History)** - Changes between different versions
-  * **[External Links](Links)** - Useful Links
+  * **[Software](wiki/Software)** - A description of how to customise and upload AstroEQ5
+  * **[Hardware](wiki/Hardware)** - Parts Lists, Design specifics, etc. of the Hardware
+  * **[Downloads](downloads)** - The AstroEQ Github download page
+  * **[Version History](wiki/History)** - Changes between different versions
+  * **[External Links](wiki/Links)** - Useful Links
 
 ### About the Project
 
