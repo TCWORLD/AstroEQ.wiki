@@ -1,4 +1,4 @@
-* [Back Home](https://github.com/TCWORLD/AstroEQ/wiki/Home)
+* [Back Home](Home)
 
 ## Revision History/Updates
 #### 5.0. Redesign of Hardware and software
