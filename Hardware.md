@@ -1,4 +1,4 @@
-* [Back Home](https://github.com/TCWORLD/AstroEQ/wiki/Home)
+* [Back Home](Home)
 
 ## Requirements
 Will describe requirements
