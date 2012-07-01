@@ -6,3 +6,5 @@
   * [External Links](https://github.com/TCWORLD/AstroEQ/wiki/Links) - Useful Links
 
 ### About the Project
+
+Please note that the Wiki is still under development - so far I have only created the pages, but I will be adding more information soon.
