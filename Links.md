@@ -1,4 +1,4 @@
-* [Back](https://github.com/TCWORLD/AstroEQ/wiki/Home)
+* [Back Home](https://github.com/TCWORLD/AstroEQ/wiki/Home)
 
 ## Useful Links
 
