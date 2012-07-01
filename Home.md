@@ -11,4 +11,7 @@ Please note that the Wiki is still under development - so far I have only create
 
 ###Wiki Updates:
 
-The Software page is now mostly done.
+The Software page is now mostly done.<br>
+The Hardware page is partially complete. Now Includes BOM.<br>
+The Links page is complete.<br>
+The Version history page is up to date.<br>
