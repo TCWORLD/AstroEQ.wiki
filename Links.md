@@ -1,9 +1,9 @@
-* [Back Home](https://github.com/TCWORLD/AstroEQ/wiki/Home)
+* [Back Home](Home)
 
 ## Useful Links
 
 ### Hardware
-* **[Farnell](www.farnell.com)** - This is where I get my components from. They ship to most of the world
+* **[Farnell](http://www.farnell.com)** - This is where I get my components from. They ship to most of the world
 * **[Batch PCB](http://batchpcb.com/index.php/Products)** - I purchase my circuit boards from here. 
 
 ### Software
