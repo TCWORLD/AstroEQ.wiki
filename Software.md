@@ -61,7 +61,7 @@ Uploading the code is pretty simple. Once you have made the customisations above
 
 ![Selecting the correct board](https://github.com/TCWORLD/AstroEQ/raw/master/WikiFiles/selectBoard.jpg)
 
-Then, plug in your AstroEQ board. Windows should then install the driver for it. If Windows says that it failed to install the driver, then it means it failed to find it through Windows Update. This does sometimes happen, but is not the end of the world. If it does happen, the you need to install it manually. Information on how to do this can be found [here](http://msdn.microsoft.com/en-us/library/windows/hardware/ff553639(v=vs.85).aspx). The driver is located at "< My Documents >\AstroEQ5\Open me first\Driver (Atmega162 Version)", and is called "mchpcdc.inf".
+Then, plug in your AstroEQ board. Windows should then install the driver for it. If Windows says that it failed to install the driver, then it means it failed to find it through Windows Update. This does sometimes happen, but is not the end of the world. If it does happen, the you need to install it manually. Information on how to do this can be found at: http://msdn.microsoft.com/en-us/library/windows/hardware/ff553639(v=vs.85).aspx . The driver is located at "< My Documents >\AstroEQ5\Open me first\Driver (Atmega162 Version)", and is called "mchpcdc.inf".
 
 Once it is installed, go back to the Arduino IDE, and select Tools->Serial Port->COMXX. The COM port will depend on what port number Windows assigned it. If it is the only com port device attached, then use the only port available in the IDE. If there is more than one you will have to use device manager to find out which com port it is (or use trial and error).
 
