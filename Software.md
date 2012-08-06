@@ -15,7 +15,7 @@ Once you have downloaded the [Arduino IDE](http://arduino.cc/en/Main/Software), 
 
 ![Open Me First folder](https://github.com/TCWORLD/AstroEQ/raw/master/WikiFiles/openMeFirst.jpg)
 
- In order for Arduino to work with AstroEQ there are a couple of fixes that need to be applied. This can be done very simply by copying the folder named "hardware" from "Open me First" to <Arduino Dir>. When you paste it, Windows will ask if you want to merge the folder with the existing one, select Yes to all folders. Also it may ask you if you want to replace some files, again just select Yes to all. Doing this will apply some patches I have made.
+ In order for Arduino to work with AstroEQ there are a couple of fixes that need to be applied. This can be done very simply by copying the folder named "hardware" to < Arduino Dir >. When you paste it, Windows will ask if you want to merge the folder with the existing one, select Yes to all folders. Also it may ask you if you want to replace some files, again just select Yes to all. Doing this will apply some patches I have made.
 
 **Step 3:** *Opening the project*
 
