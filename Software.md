@@ -46,7 +46,7 @@ Enter the numbers for your mount in the three green boxes. If you don't know the
 (Side note: If the aVal number is too large, you will see that the purple "Scalar" box is increased from being 1. The number given is the smallest value the scalar can be. You can use that number without any issue, but should you want to overwrite it with your own, simply enter your own scaler in the "Overwrite Scalar" cell. You *shouldn't* need to do this.)
 
 
-Once the numbers are entered, copy the cell containing the new initialisation code, the go back to the Arduino IDE. In the AstroEQ5 tab of the IDE sketchbook, there is a line (very near the to) which reads "#include "synta.h"". Below this line there is a long comment which explains how to configure the mount. This comment essentially explains how the excel calculator works, in case you want to do the calculations yourself.
+Once the numbers are entered, copy the cell containing the new initialisation code, the go back to the Arduino IDE. In the AstroEQ5 tab of the IDE sketchbook, there is a line (very near the top) which reads "#include "synta.h"". Below this line there is a long comment which explains how to configure the mount. This comment essentially explains how the excel calculator works, in case you want to do the calculations yourself.
 
 If you scroll down through this comment, you will reach a line which is very similar to the one given to you in excel (There is a comment above it which says that it is the initialisation code). Replace this line with the copied cell from Excel.
 
