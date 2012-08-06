@@ -5,7 +5,7 @@ Once you have downloaded the [Arduino IDE](http://arduino.cc/en/Main/Software), 
 
 **Step 1:** *Unpacking the Arduino IDE* 
  
- The IDE comes in a ZIP archive which just needs extracting as you normal. The extracted folder can be placed anywhere on your computer, but for the purposes of this Wiki I will assume that it is extracted to < Arduino Dir>, simply change any mention of this to be the actual place you extracted it to.
+ The IDE comes in a ZIP archive which just needs extracting as you normal. The extracted folder can be placed anywhere on your computer, but for the purposes of this Wiki I will assume that it is extracted to < Arduino Dir >, simply change any mention of this to be the actual place you extracted it to.
  
  Under < Arduino Dir > should be located a set of folders, such as 'drivers', 'hardware', 'libraries', etc. along with an executable called "arduino.exe". If you can see these folders, then you have successfully unpacked the IDE. You may wish to create a shortcut to the "arduino.exe" file on the desktop of your PC to make it easier to run the IDE.
 
