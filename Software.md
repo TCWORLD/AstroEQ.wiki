@@ -5,13 +5,13 @@ Once you have downloaded the [Arduino IDE](http://arduino.cc/en/Main/Software), 
 
 **Step 1:** *Unpacking the Arduino IDE* 
  
- The IDE comes in a ZIP archive which just needs extracting as you normal. The extracted folder can be placed anywhere on your computer, but for the purposes of this Wiki I will assume that it is extracted to <Arduino Dir>, simply change any mention of this to be the actual place you extracted it to.
+ The IDE comes in a ZIP archive which just needs extracting as you normal. The extracted folder can be placed anywhere on your computer, but for the purposes of this Wiki I will assume that it is extracted to < Arduino Dir>, simply change any mention of this to be the actual place you extracted it to.
  
- Under <Arduino Dir> should be located a set of folders, such as 'drivers', 'hardware', 'libraries', etc. along with an executable called "arduino.exe". If you can see these folders, then you have successfully unpacked the IDE. You may wish to create a shortcut to the "arduino.exe" file on the desktop of your PC to make it easier to run the IDE.
+ Under < Arduino Dir > should be located a set of folders, such as 'drivers', 'hardware', 'libraries', etc. along with an executable called "arduino.exe". If you can see these folders, then you have successfully unpacked the IDE. You may wish to create a shortcut to the "arduino.exe" file on the desktop of your PC to make it easier to run the IDE.
 
 **Step 2:** *Getting the IDE ready for AstroEQ*
 
- The AstroEQ5.zip download from the Downloads page contains two parts. Firstly there is the AstroEQ5 project, and secondly there is a folder called "Open Me First". To start with you need to extract the ZIP file. When you extract it, it is important that you put the extracted files in the following location: <My Documents>\Arduino\AstroEQ5\. Once it is extracted, navigate to "<My Documents>\Arduino\AstroEQ5\Open Me First".
+ The AstroEQ5.zip download from the Downloads page contains two parts. Firstly there is the AstroEQ5 project, and secondly there is a folder called "Open Me First". To start with you need to extract the ZIP file. When you extract it, it is important that you put the extracted files in the following location: < My Documents >\Arduino\AstroEQ5\. Once it is extracted, navigate to "< My Documents >\Arduino\AstroEQ5\Open Me First".
 
 ![Open Me First folder](https://github.com/TCWORLD/AstroEQ/raw/master/WikiFiles/openMeFirst.jpg)
 
@@ -61,7 +61,7 @@ Uploading the code is pretty simple. Once you have made the customisations above
 
 ![Selecting the correct board](https://github.com/TCWORLD/AstroEQ/raw/master/WikiFiles/selectBoard.jpg)
 
-Then, plug in your AstroEQ board. Windows should then install the driver for it. If Windows says that it failed to install the driver, then it means it failed to find it through Windows Update. This does sometimes happen, but is not the end of the world. If it does happen, the you need to install it manually. Information on how to do this can be found [here](http://msdn.microsoft.com/en-us/library/windows/hardware/ff553639(v=vs.85).aspx). The driver is located at "<My Documents>\AstroEQ5\Open me first\Driver (Atmega162 Version)", and is called "mchpcdc.inf".
+Then, plug in your AstroEQ board. Windows should then install the driver for it. If Windows says that it failed to install the driver, then it means it failed to find it through Windows Update. This does sometimes happen, but is not the end of the world. If it does happen, the you need to install it manually. Information on how to do this can be found [here](http://msdn.microsoft.com/en-us/library/windows/hardware/ff553639(v=vs.85).aspx). The driver is located at "< My Documents >\AstroEQ5\Open me first\Driver (Atmega162 Version)", and is called "mchpcdc.inf".
 
 Once it is installed, go back to the Arduino IDE, and select Tools->Serial Port->COMXX. The COM port will depend on what port number Windows assigned it. If it is the only com port device attached, then use the only port available in the IDE. If there is more than one you will have to use device manager to find out which com port it is (or use trial and error).
 
