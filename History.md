@@ -1,7 +1,11 @@
 * [Back Home](Home)
 
 ## Revision History/Updates
-#### 5.1. Redesign of Hardware and software
+#### 5.2. Software Patch + Alternative hardware possibility
+  * Added the ability for the speed at which goto's move the mount has been added
+  * Added support for using the Pololu A4983 Breakout Board, rather than the DRV8824 for ease of DIY.
+
+#### 5.1. Software Patch
   * Added support for mounts which have a different gear ratio on each axis.
 
 #### 5.0. Redesign of Hardware and software
