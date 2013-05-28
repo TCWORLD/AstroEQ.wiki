@@ -17,7 +17,8 @@ If the driver fails to install, then you need to install it manually. Informatio
 First you need to have downloaded and extracted the configuration utility from the downloads page (AstroEQ6-ConfigUtility.zip). Once extracted you will find an EXE called **AstroEQ.exe**. This is the utility which is now used to program AstroEQ. 
 
 Upon opening the utility a splash screen will appear with the AstroEQ logo, this will then disappear and you will be presented with the home screen:
-![AstroEQ Update Utility Home Screen](https://github.com/TCWORLD/AstroEQ/blob/master/WikiFiles/Home.JPG)
+
+![AstroEQ Update Utility Home Screen](https://raw.github.com/TCWORLD/AstroEQ/master/WikiFiles/Home.JPG)
 
 _NOTE: For people using Windows Vista/7/8, you will be asked by Windows whether you want to allow AstroEQ to make changes to your computer. You will need to select Yes. Nothing on your computer will be changed, however admin rights are required to access the USB port to which AstroEQ is connected._
 
@@ -31,7 +32,7 @@ In order for the utility to work, a special EEPROM firmware needs to be loaded o
 
 If successful, Click Next to move onto the next step.
 
-![Programming EEPROM Configuration Firmware](https://github.com/TCWORLD/AstroEQ/blob/master/WikiFiles/Programmer.JPG)
+![Programming EEPROM Configuration Firmware](https://raw.github.com/TCWORLD/AstroEQ/master/WikiFiles/Programmer.JPG)
 
 ## (2) Loading Prior Configuration
 
@@ -40,7 +41,7 @@ Should the read fail, it could mean that the EEPROM inside AstroEQ has become co
 
 Click Next to move on to the next step.
 
-![Reading Previous Configuration](https://github.com/TCWORLD/AstroEQ/blob/master/WikiFiles/Reading Stored Values.JPG)
+![Reading Previous Configuration](https://raw.github.com/TCWORLD/AstroEQ/master/WikiFiles/Reading Stored Values.JPG)
 
 ## (3) Repairing or Rebuilding the EEPROM
 
@@ -63,7 +64,7 @@ Once all the values are entered, click the 'Update' button for any axis whose da
 
 _NOTE: if you do not need to change the axis values, then don't press the update button. For example you can change the Axis direction without pressing update. This is useful if you have a previously stored configuration which was loaded in the second step._
 
-![AstroEQ Configuration Screen](https://github.com/TCWORLD/AstroEQ/blob/master/WikiFiles/Config Screen.JPG)
+![AstroEQ Configuration Screen](https://raw.github.com/TCWORLD/AstroEQ/master/WikiFiles/Config Screen.JPG)
 
 Once valid values are entered, the 'Done' button will be enabled which will allow you to move to the next step.
 
@@ -73,7 +74,7 @@ In step 5, the utility will automatically store the values set on the previous s
 Then click Next.
 If the configuration fails, you can press the Back button and then try again. If it keeps failing, open a Github Issue and i will try to help.
 
-![Mount Configuration Stored](https://github.com/TCWORLD/AstroEQ/blob/master/WikiFiles/Stored Config.JPG)
+![Mount Configuration Stored](https://raw.github.com/TCWORLD/AstroEQ/master/WikiFiles/Stored Config.JPG)
 
 ## (6) AstroEQ Firmware Update
 
@@ -81,14 +82,14 @@ The next step is to upload the AstroEQ firmware itself. Again this is an automat
 
 Once the upload is complete, press Next. Should the upload fail, let me know.
  
-![Uploading the AstroEQ Firmware](https://github.com/TCWORLD/AstroEQ/blob/master/WikiFiles/Uploading AstroEQ.JPG)
+![Uploading the AstroEQ Firmware](https://raw.github.com/TCWORLD/AstroEQ/master/WikiFiles/Uploading AstroEQ.JPG)
 
 ## (7) Testing time
 
 If EQMOD is installed on your computer, the AstroEQ Update Utility will automatically configure it for AstroEQ. This configuration is just a case of setting the EQMOD COM port to that which AstroEQ uses, no other EQMOD settings will be changed.
 EQMOD will then be opened and you can test the AstroEQ board out using the Slew and track rate controls.
 
-![EQMOD loaded for testing](https://github.com/TCWORLD/AstroEQ/blob/master/WikiFiles/EQMOD Loaded.JPG)
+![EQMOD loaded for testing](https://raw.github.com/TCWORLD/AstroEQ/master/WikiFiles/EQMOD Loaded.JPG)
 
 When finished testing, click the Done button in the configuration utility to close EQMOD.
 
@@ -97,4 +98,4 @@ When finished testing, click the Done button in the configuration utility to clo
 If you have made it this far, AstroEQ is good to go. You can run the utility any time you like if you need to change any values or settings.
 Click the Finished button to close the AstroEQ Update Utility.
 
-![Finished :D](https://github.com/TCWORLD/AstroEQ/blob/master/WikiFiles/Update Complete.JPG)
+![Finished :D](https://raw.github.com/TCWORLD/AstroEQ/master/WikiFiles/Update Complete.JPG)
