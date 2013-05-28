@@ -4,7 +4,7 @@
 
 ### Hardware
 * **[Farnell](http://www.farnell.com)** - This is where I get my components from. They ship to most of the world
-* **[Batch PCB](http://batchpcb.com/index.php/Products)** - I purchase my circuit boards from here. 
+* **[iTead Studio](http://imall.iteadstudio.com/open-pcb/pcb-prototyping/im120418002.html)** - I purchase my circuit boards from here. 
 
 ### Software
 * **[Arduino IDE](http://arduino.cc/en/Main/Software)** - Free software required to compile AstroEQ
