@@ -15,6 +15,7 @@ _28/5/13_
 Updated Link to downloads page
 Updated Documentation
 Uploaded new AstroEQ Version
+
 _1/7/12_
 The Software page is now mostly done.<br>
 The Hardware page is partially complete. Now Includes BOM.<br>
