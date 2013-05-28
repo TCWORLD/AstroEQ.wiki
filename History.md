@@ -1,6 +1,13 @@
 * [Back Home](Home)
 
 ## Revision History/Updates
+#### 6.0. Major Software Rewrite
+  * Completely rewritten motor control routines
+  * Changed the way values are calculated for increased accuracy
+  * Added configuration utility to make calculations easier - no more need for Excel.
+
+***
+
 #### 5.2. Software Patch + Alternative hardware possibility
   * Added the ability for the speed at which goto's move the mount has been added
   * Added support for using the Pololu A4983 Breakout Board, rather than the DRV8824 for ease of DIY.
