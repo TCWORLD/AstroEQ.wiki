@@ -1,7 +1,7 @@
 ### Contents
   * **[Software](wiki/Software)** - A description of how to customise and upload AstroEQ5
   * **[Hardware](wiki/Hardware)** - Parts Lists, Design specifics, etc. of the Hardware
-  * **[Downloads](downloads)** - The AstroEQ Github download page
+  * **[Downloads](tree/master/Downloads)** - The AstroEQ Github download page
   * **[Version History](wiki/History)** - Changes between different versions
   * **[External Links](wiki/Links)** - Useful Links
 
@@ -11,6 +11,11 @@ Please note that the Wiki is still under development - so far I have only create
 
 ###Wiki Updates:
 
+_28/5/13_
+Updated Link to downloads page
+Updated Documentation
+Uploaded new AstroEQ Version
+_1/7/12_
 The Software page is now mostly done.<br>
 The Hardware page is partially complete. Now Includes BOM.<br>
 The Links page is complete.<br>
