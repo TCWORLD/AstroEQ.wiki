@@ -15,7 +15,7 @@ The driver current limit can be set to suit your motor. The limit is set by adju
 The current can be measured by using a voltmeter to measure the voltage at the reference test point. This voltage can be converted to current as follows.
 
 For the A4988:
-![equation](http://www.sciweavers.org/tex2img.php?eq=I_%7Blimit%7D%20%3D%20V_%7Bref%7D%20%20%5Ctimes%20%202.5&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+![equation](http://www.sciweavers.org/tex2img.php?eq=I_%7Blimit%7D%20%3D%20V_%7Bref%7D%20%5Ctimes%202.5&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
 
 For the DRV8825:
 ![equation](http://www.sciweavers.org/tex2img.php?eq=I_%7Blimit%7D%20%3D%20V_%7Bref%7D%20%20%5Ctimes%20%202&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
