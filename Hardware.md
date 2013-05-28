@@ -88,6 +88,6 @@ At the moment, AstroEQ is only capable of driving Stepper Motors, so is not comp
 |1 |1N4148 |9565124 |MULTICOMP - 1N4148. - DIODE, 100V,150MA, DO-35 |
 
 ####Driver Boards:
-|Qty.	|Value		|Farnell Code	|Description|
+|Qty.	|Value		|Pololu Part No.	|Description|
 |--------|-----------------:|:-----------------|:-----------|
-|2 |Driver |---------- |Pololu Motor Driver board. Either A4988 or DRV8825 |
+|2 |Driver | #2132 or #1182 |Pololu Motor Driver board. Either A4988 or DRV8825 |
