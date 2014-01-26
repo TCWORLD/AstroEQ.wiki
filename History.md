@@ -1,6 +1,36 @@
 * [Back Home](Home)
 
 ## Revision History/Updates
+
+#### 6.8. Optimisation of Comms
+  * More optimised code for Serial Communications.
+  * Reduces command response time for more reliable Guiding.
+
+#### 6.7. Acceleration delay reduced at low speed
+  * For speed < 2X Sidereal, the mount will start directly at that speed
+  * Reduced starting time of mount
+  * Support for PHD Guiding through EQMOD completed.
+
+#### 6.6. Testing Version Not Publically Released (PHD Support Added)
+
+#### 6.5. Completely Rewritten Ac/Deceleration Routines
+  * New & improved acceleration and deceleration routines
+  * Correct Behaviour when reversing direction - slow to a stop, then accelerate.
+  * Much more linear profile.
+
+#### 6.4. Testing Version Not Publically Released
+
+#### 6.3. Deceleration Routines Bugfix
+  * Fixes a glitch which causes the mount to not decelerate under EQMOD Rate Limiting
+
+#### 6.2. Added ability to change Goto Speed
+  * The Goto Speed used for each axis can be set using the Configuration Utility
+  * Set as a user defined multiple of the sidereal rate.
+
+#### 6.1. Added ST4 Support
+  * Software now supports ST4
+  * Refer to the ST4-Mod-Pics.zip file in the Downloads folder for how to add a guide port.
+
 #### 6.0. Major Software Rewrite
   * Completely rewritten motor control routines
   * Changed the way values are calculated for increased accuracy
