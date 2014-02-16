@@ -5,19 +5,11 @@ Will describe requirements
 
 ## System Specifics
 
-There are two different types of Motor Driver used on the new version of AstroEQ, a low current version and a high current version. 
-The low current version is the **A4988 Stepper Driver** which is capable of providing up to **1A** per coil without needing a heatsink.
-The high current version is the **DRV8825 Stepper Driver** which is capable of providing up to **1.5A **without a heatsink.
-
-Each driver is capable of doing **1/16th microstepping **which allows for increased resolution and better speed accuracy. In previous versions of the documentation this was mistaken for 1/64th microstepping which resulted in all speeds being 4x what they should have been. This mistake has now been **corrected**.
+The Motor Driver used on the new version of AstroEQ is the **DRV8825 Stepper Driver** which is capable of providing up to **1.5A **without a heatsink.
 
 The driver current limit can be set to suit your motor. The limit is set by adjusting a potentiometer on the motor driver boards. The potentiometers look like a cross cut screw head. Turning them **Clockwise INCREASES** the current and vice versa.
 The current can be measured by using a voltmeter to measure the voltage at the reference test point. This voltage can be converted to current as follows.
 
-For the A4988:
-![equation](http://www.sciweavers.org/tex2img.php?eq=I_%7Blimit%7D%20%3D%20V_%7Bref%7D%20%5Ctimes%202.5&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
-
-For the DRV8825:
 ![equation](http://www.sciweavers.org/tex2img.php?eq=I_%7Blimit%7D%20%3D%20V_%7Bref%7D%20%20%5Ctimes%20%202&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
 
 
@@ -25,8 +17,7 @@ For the DRV8825:
 The power input has a protection diode designed to run at >4A continuously, meaning that it shouldn't heat up and thus doesn't need a heatsink. By using this diode, the board is protected from accidentally connecting a supply with the wrong polarity. Care should be taken when installing the diode to make sure it is the correct way round.
 
 <br>
-The board should be supplied with no more than 15V DC, and no less than 9V DC. For best performance, a 12V DC Supply capable of sourcing a current of:
-![equation](http://www.sciweavers.org/tex2img.php?eq=4%20%5Ctimes%20I_%7Blimit%7D%20%2B%200.2A&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+The board should be supplied with no more than 15V DC, and no less than 9V DC. For best performance, a 12V DC Supply capable of sourcing a current of 4 times the limit current.
 
 <br>
 There is an onboard LM78L05 Regulator to supply the Atmega IC with a regulated +5v supply. As such, if the power is disconnected, the whole board, except for the USB-Serial port will be shut down. This means that you can reset the board by simply unplugging the power. 
@@ -90,4 +81,4 @@ At the moment, AstroEQ is only capable of driving Stepper Motors, so is not comp
 ####Driver Boards:
 |Qty.	|Value		|Pololu Part No.	|Description|
 |--------|-----------------:|:-----------------|:-----------|
-|2 |Driver | #2132 or #1182 |Pololu Motor Driver board. Either A4988 or DRV8825 |
+|2 |Driver | #2133 |Pololu DRV8825 Motor Driver board |
