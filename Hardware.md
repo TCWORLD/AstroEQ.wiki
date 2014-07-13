@@ -5,7 +5,7 @@ Will describe requirements
 
 ## System Specifics
 
-The Motor Driver used on the new version of AstroEQ is the **DRV8825 Stepper Driver** which is capable of providing up to **1.5A **without a heatsink.
+The Motor Driver used on the new version of AstroEQ is the **DRV8825 Stepper Driver** which is capable of providing up to **1.25A **without a heatsink.
 
 The driver current limit can be set to suit your motor. The limit is set by adjusting a potentiometer on the motor driver boards. The potentiometers look like a cross cut screw head. Turning them **Clockwise INCREASES** the current and vice versa.
 The current can be measured by using a voltmeter to measure the voltage at the reference test point. This voltage can be converted to current as: Ilimit = 2 x Vref
