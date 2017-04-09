@@ -7,9 +7,13 @@
 
 ### About the Project
 
-Please note that the Wiki is still under development - so far I have only created the pages, but I will be adding more information soon.
+Please note that the Wiki is no longer being developed or used. Please refer to the [AstroEQ website](https://astroeq.co.uk) for more information.
 
 ###Wiki Updates:
+
+_09/4/17_
+
+Removed outdated information for Wiki and refer users to correct information on the AstroEQ website.
 
 _28/5/13_
 
