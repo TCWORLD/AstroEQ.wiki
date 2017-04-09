@@ -9,7 +9,7 @@
 
 Please note that the Wiki is no longer being developed or used. Please refer to the [AstroEQ website](https://astroeq.co.uk) for more information.
 
-###Wiki Updates:
+### Wiki Updates:
 
 _09/4/17_
 
